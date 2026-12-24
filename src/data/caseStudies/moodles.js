@@ -5,7 +5,7 @@ export default {
   overview: {
     title: "Overview",
     what:
-      "Moodles is a mood tracking app built around one idea: logging how you feel shouldn't take longer than feeling it. Instead of journaling, users tap one of twelve illustrated faces. No typing, no required text, no multi step flow. The whole interaction is designed to fit inside five seconds.",
+      "Moodles is a mood tracking app built around one idea: logging how you feel shouldn't take longer than feeling it. Instead of journaling, users tap one of twelve illustrated faces. No typing, no required text, no multi step flow. The whole interaction is designed to fit inside five seconds. This case study covers the prototype, and the launched app builds on it.",
     role: "Product Designer (UX/UI)",
     timeline: "4 to 6 weeks · Live on the App Store",
     team: "Solo",
@@ -285,6 +285,26 @@ export default {
       ],
     },
     {
+      id: "launch",
+      title: "What changed at launch",
+      body:
+        "The app on the App Store grew beyond the prototype. The daily check in now uses twelve mood words, with one face that changes to match. My prototype testing favored faces, so comparing the two in the live app is the next thing I want to test.",
+      items: [
+        {
+          label: "Mood Mix",
+          text: "You can feel a lot of things at once. Blending colors lets people show that without having to name it.",
+        },
+        {
+          label: "Moments",
+          text: "Small memories can make your day, so people can save them as photos, voice notes, or short reflections.",
+        },
+        {
+          label: "Buddy",
+          text: "Taking care of something else can help you take care of yourself. Buddy grows as people complete self care activities.",
+        },
+      ],
+    },
+    {
       id: "measuring",
       beat: "Outcomes",
       title: "Measuring success",
@@ -337,7 +357,6 @@ export default {
         "Home screen widget so logging doesn't require opening the app",
         "AI generated insights that surface patterns in plain language",
         "Apple Watch quick log for an even faster check in",
-        "Optional journaling layer for users who want more depth over time",
         "Opt in mood sharing with a trusted contact or therapist",
       ],
     },

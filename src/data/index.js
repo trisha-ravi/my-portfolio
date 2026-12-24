@@ -23,6 +23,7 @@ export const PROJECTS = [
     team: "Solo",
     duration: "4 to 6 weeks · Live on the App Store",
     platform: "iOS · Figma",
+    links: [{ label: "View on the App Store", href: "https://apps.apple.com/us/app/moodles/id6778432299" }],
   },
   {
     id: "p03",
