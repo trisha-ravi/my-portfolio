@@ -7,7 +7,7 @@ export default {
     what:
       "Moodles is a mood tracking app built around one idea: logging how you feel shouldn't take longer than feeling it. Instead of journaling, users tap one of twelve illustrated faces. No typing, no required text, no multi step flow. The whole interaction is designed to fit inside five seconds.",
     role: "Product Designer (UX/UI)",
-    timeline: "4 to 6 weeks (concept project)",
+    timeline: "4 to 6 weeks · Live on the App Store",
     team: "Solo",
   },
   fastTrack: {
@@ -288,7 +288,7 @@ export default {
       id: "measuring",
       beat: "Outcomes",
       title: "Measuring success",
-      body: "Post launch, I'd track this across five layers:",
+      body: "I'd track this across five layers:",
       items: [
         {
           label: "Activation",

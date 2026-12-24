@@ -4,7 +4,7 @@ export default {
     what:
       "Apex Reviews is a feedback platform built around one idea: game studios shouldn't have to choose between drowning in player comments and flattening them into a useless score. We use AI to pull reviews and community chatter into themed, prioritized insights — with every claim linked back to the original post — so teams can act on signal instead of noise.",
     role: "Co-Founder · Product Designer",
-    timeline: "Aug 2024 — Present",
+    timeline: "Aug 2024 — May 2026",
     team: "3 co-founders",
   },
   fastTrack: {
@@ -13,7 +13,7 @@ export default {
     challenge:
       "Live-service teams drown in player feedback that sentiment scores can't explain — and manual reading doesn't scale when the next patch is days away.",
     outcomes: [
-      { label: "Traction", text: "2 paid pilots from demo day" },
+      { label: "Research", text: "20+ user interviews" },
       { label: "Product bet", text: "Ranked themes with source links" },
       { label: "Trust model", text: "Every AI claim is verifiable" },
     ],
@@ -59,7 +59,6 @@ export default {
             "Surface actionable themes, not just sentiment scores",
             "Preserve context by linking every insight to original posts",
             "Let non-analysts understand player priorities without a specialist bottleneck",
-            "Land pilot partnerships with live-service studios",
           ],
         },
       ],
@@ -211,7 +210,7 @@ export default {
       beat: "What redirected the work",
       title: "Testing and what changed because of it",
       body:
-        "Demo-day pitches and pilot conversations with two studios shaped the product more than any internal review.",
+        "More than 20 user interviews shaped the product more than any internal review.",
       findings: [
         {
           label: "What people struggled with",
@@ -230,7 +229,7 @@ export default {
         },
       ],
       footer:
-        "None of these were polish passes. Each one came from watching studios refuse to act on a claim they couldn't open and check.",
+        "None of these were polish passes. Each one made the product easier to act on or easier to trust.",
     },
     {
       id: "accessibility",
@@ -261,10 +260,6 @@ export default {
           label: "Sarcasm and memes",
           text: "Gaming communities use language general sentiment models miss. Gaming-specific training data remains an ongoing priority, not a solved checkbox.",
         },
-        {
-          label: "Business goal alignment",
-          text: "Pilot partnerships validated willingness to pay before we invested in advanced collaboration features. Build the workflow people will renew, then deepen it.",
-        },
       ],
     },
     {
@@ -283,11 +278,11 @@ export default {
         },
         {
           label: "Retention",
-          text: "weekly return rate, pilot renewal rate",
+          text: "weekly return rate, renewal rate",
         },
         {
           label: "Business",
-          text: "pilot conversion to paid, self-reported time saved vs. manual review",
+          text: "trial conversion to paid, self-reported time saved vs. manual review",
         },
         {
           label: "Quality",
@@ -305,7 +300,7 @@ export default {
         didnt:
           "Early versions tried to show everything at once. Studios wanted a ranked fix this first view, not a wall of equal-weight data.",
         surprised:
-          "Demo day landed two paid pilots — validation came faster than expected once we focused on one clear workflow instead of a broad platform pitch.",
+          "How quickly AI summaries lost people's trust without a link to the source. That made source links a core feature, not an extra.",
         improve:
           "I'd invest earlier in gaming-specific NLP evaluation and run structured usability tests with community managers, not just founder intuition.",
         learned:

@@ -21,7 +21,7 @@ export const PROJECTS = [
     outcome:
       "Moodles encourages emotional awareness through the simplest daily habit possible. By making mood tracking effortless, the app helps users recognize patterns in their emotions without adding stress or extra work to their day.",
     team: "Solo",
-    duration: "4 to 6 weeks (concept project)",
+    duration: "4 to 6 weeks · Live on the App Store",
     platform: "iOS · Figma",
   },
   {
@@ -44,9 +44,9 @@ export const PROJECTS = [
     approach:
       "We built for prioritization with proof: AI clusters feedback into ranked themes, and every insight links back to source posts so teams can verify before they act. Speed without a black box — because studios won't ship a fix on a claim they can't check.",
     outcome:
-      "Demo day landed two paid pilots. Looking ahead: deeper gaming-specific models, team collaboration around themes, and integrations that put insights where studios already work.",
+      "We built an MVP through CREATE-X, shaped by 20+ user interviews. Ideas for taking it further: deeper gaming-specific models, team collaboration around themes, and integrations that put insights where studios already work.",
     team: "3 co-founders",
-    duration: "Aug 2024 — Present",
+    duration: "Aug 2024 — May 2026",
     platform: "Web · React 18 · Node · AI",
   },
   {
@@ -211,7 +211,7 @@ export const ROLES = [
     no: "07",
     role: "Co-Founder",
     org: "Apex Reviews — Georgia Tech CREATE-X",
-    time: "Aug 2024 — Present",
+    time: "Aug 2024 — May 2026",
     where: "Atlanta, GA",
     bullets: [
       "Co-founded startup through competitive CREATE-X accelerator program, building an AI-powered gaming feedback platform.",
