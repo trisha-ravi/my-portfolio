@@ -3,9 +3,8 @@ export default {
     title: "Overview",
     what:
       "Spotify Wrapped is beloved — but locking music insights to one day a year leaves a year-long gap. This native Android app makes discovery continuous: touch-first visualizations, real-time Spotify sync, and AI insights that explain how tastes shift, not just what topped December.",
-    role: "Solo Designer & Developer",
+    role: "Designer & Developer",
     timeline: "Feb 2024 — Mar 2024",
-    team: "Solo",
   },
   fastTrack: {
     label: "Fast track",

@@ -333,10 +333,12 @@ export default function ProjectCaseStudy({ study, project }) {
             <dt>Timeline</dt>
             <dd>{timeline}</dd>
           </div>
-          <div>
-            <dt>Team</dt>
-            <dd>{team}</dd>
-          </div>
+          {team && (
+            <div>
+              <dt>Team</dt>
+              <dd>{team}</dd>
+            </div>
+          )}
         </dl>
       </section>
 

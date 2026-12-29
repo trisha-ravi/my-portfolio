@@ -60,7 +60,7 @@ export const PROJECTS = [
     type: "coding",
     summary:
       "A mobile-first Spotify analytics app for year-round discovery — not just December.",
-    role: "Solo Designer & Developer",
+    role: "Designer & Developer",
     tags: ["Android Studio", "Kotlin", "UX Research", "Figma"],
     swatch: "#231f1c",
     context:
@@ -71,7 +71,6 @@ export const PROJECTS = [
       "I designed for progressive disclosure — overview cards, expandable detail, full-screen deep dives — so curiosity stays light by default and deeper when you want it. Native Android with Jetpack Compose kept charts touch-first and fast enough that performance felt like part of the product.",
     outcome:
       "Tested with 12 users: 100% preferred year-round access; 10 of 12 found mobile visualizations significantly easier than desktop analytics. Hit consistent 60fps with 10,000+ records, cut API calls 70% with offline caching, and kept average load under 1.2 seconds.",
-    team: "Solo",
     duration: "Feb 2024 — Mar 2024",
     platform: "Android Studio · Kotlin · Firebase · Material Design 3",
     links: [{ label: "View project", href: "https://mewkat36.wixstudio.com/spotifywrapped" }],
@@ -135,7 +134,7 @@ export const ILLUSTRATION_SERIES = [
 export const ROLES = [
   {
     no: "01",
-    role: "Strategic Communications & Development Assistant",
+    role: "Strategic Communications & Development Student Assistant",
     org: "Center for Digital Human Security (CDHS) — Georgia Tech",
     time: "Sep 2026 — Present",
     where: "Atlanta, GA",
@@ -175,7 +174,7 @@ export const ROLES = [
     no: "04",
     role: "Senior iOS Designer",
     org: "iOS Development Club — Georgia Tech",
-    time: "Aug 2025 — May 2026",
+    time: "Aug 2025 — Dec 2025",
     where: "Atlanta, GA",
     bullets: [
       "Directed teams of 3–4 junior designers per project — managing design operations, assigning tasks, and mentoring team members across multiple app initiatives.",
@@ -205,7 +204,7 @@ export const ROLES = [
     bullets: [
       "Conducted background research from academic articles to inform study design on user trust and perception of AI.",
       "Designed and distributed user surveys to collect quantitative and qualitative feedback, informing prototype iterations.",
-      "Researched user interactions with AI agents, increasing engagement by 25% through improved UX design; studied how fidelity impacts trust, resulting in a 15% increase in perceived reliability.",
+      "Researched how people interact with AI agents and how prototype fidelity affects their trust.",
     ],
   },
   {
@@ -216,8 +215,8 @@ export const ROLES = [
     where: "Atlanta, GA",
     bullets: [
       "Co-founded startup through competitive CREATE-X accelerator program, building an AI-powered gaming feedback platform.",
-      "Engineered high-performance React 18 application with micro-frontend architecture — 45% bundle size reduction and sub-2s load times.",
-      "Built enterprise-grade component library with 47+ reusable elements using advanced React patterns, accelerating development velocity by 60%.",
+      "Built the web app in React 18 with a micro-frontend architecture.",
+      "Built a library of reusable React components to keep the interface consistent and speed up development.",
       "Led product design from concept to MVP; created pixel-perfect Figma prototypes and conducted 20+ user interviews to validate product-market fit.",
     ],
   },
@@ -228,8 +227,8 @@ export const ROLES = [
     time: "Mar 2024 — May 2025",
     where: "Atlanta, GA",
     bullets: [
-      "Spearheaded comprehensive brand transformation, developing a cohesive design system that increased social media engagement by 150% and membership by 40%.",
-      "Built and managed a high-performing creative team of 8 designers; agile design processes improved project delivery speed by 3x.",
+      "Led a full rebrand and built a cohesive design system that helped grow social media engagement and club membership.",
+      "Built and managed a creative team of 8 designers, introducing agile design processes that improved project delivery speed.",
     ],
   },
 ];

@@ -673,7 +673,7 @@ main > section:first-child {
 }
 
 .work__card-meta {
-  padding: 16px 4px 4px;
+  padding: 18px 20px 22px;
   display: flex;
   flex-direction: column;
   gap: 4px;
@@ -681,6 +681,8 @@ main > section:first-child {
 }
 
 .work__card-title {
+  margin: 0;
+  font-weight: 400;
   font-family: var(--serif);
   font-size: 22px;
   letter-spacing: -0.02em;

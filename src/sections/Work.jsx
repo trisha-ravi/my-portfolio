@@ -61,6 +61,11 @@ export default function Work() {
               <div className="home-projects__media">
                 <ProjectThumbnail project={project} cover={cover} index={i} />
               </div>
+              <div className="work__card-meta">
+                <h2 className="work__card-title">{project.title}</h2>
+                <span className="work__card-kicker">{project.kicker}</span>
+                <p className="work__card-desc">{project.summary}</p>
+              </div>
             </Link>
           );
         })}
