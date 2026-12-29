@@ -1,34 +1,8 @@
 export const PROJECTS = [
   {
-    id: "p06",
-    slug: "moodles",
-    no: "01",
-    title: "Moodles",
-    kicker: "iOS · UX/UI",
-    year: "2025",
-    type: "ux/ui",
-    summary:
-      "A mood tracking app that makes emotional check-ins effortless.",
-    role: "Product Designer (UX/UI)",
-    tags: ["iOS", "UX/UI", "Figma", "Mobile", "Supabase"],
-    swatch: "#3db8b0",
-    context:
-      "Moodles is a mood tracking app built around one idea: logging how you feel shouldn't take longer than feeling it. Instead of journaling, users tap one of twelve illustrated faces. No typing, no required text, no multi step flow. The whole interaction is designed to fit inside five seconds.",
-    problem:
-      "Most mood tracking apps get abandoned within weeks. The real issue isn't just speed — it's translation. People often know how they feel but struggle to put it into words, so any flow that still requires journaling solves the wrong layer of the problem.",
-    approach:
-      "I designed for recognition instead of construction: twelve illustrated faces you scan and match, not a feeling you have to describe. One tap logs the check-in in under five seconds, with optional notes only if you want them — so the habit can hold without becoming another chore.",
-    outcome:
-      "Moodles encourages emotional awareness through the simplest daily habit possible. By making mood tracking effortless, the app helps users recognize patterns in their emotions without adding stress or extra work to their day.",
-    team: "Solo",
-    duration: "4 to 6 weeks · Live on the App Store",
-    platform: "iOS · Figma",
-    links: [{ label: "View on the App Store", href: "https://apps.apple.com/us/app/moodles/id6778432299" }],
-  },
-  {
     id: "p03",
     slug: "apex-reviews",
-    no: "02",
+    no: "01",
     title: "Apex Reviews",
     kicker: "Web · CREATE-X",
     year: "2024",
@@ -53,7 +27,7 @@ export const PROJECTS = [
   {
     id: "p05",
     slug: "spotify-wrapped",
-    no: "03",
+    no: "02",
     title: "Spotify Wrapped",
     kicker: "Android · Native",
     year: "2024",
@@ -74,6 +48,32 @@ export const PROJECTS = [
     duration: "Feb 2024 — Mar 2024",
     platform: "Android Studio · Kotlin · Firebase · Material Design 3",
     links: [{ label: "View project", href: "https://mewkat36.wixstudio.com/spotifywrapped" }],
+  },
+  {
+    id: "p06",
+    slug: "moodles",
+    no: "03",
+    title: "Moodles",
+    kicker: "iOS · UX/UI",
+    year: "2025",
+    type: "ux/ui",
+    summary:
+      "A mood tracking app that makes emotional check-ins effortless.",
+    role: "Product Designer (UX/UI)",
+    tags: ["iOS", "UX/UI", "Figma", "Mobile", "Supabase"],
+    swatch: "#3db8b0",
+    context:
+      "Moodles is a mood tracking app built around one idea: logging how you feel shouldn't take longer than feeling it. Instead of journaling, users tap one of twelve illustrated faces. No typing, no required text, no multi step flow. The whole interaction is designed to fit inside five seconds.",
+    problem:
+      "Most mood tracking apps get abandoned within weeks. The real issue isn't just speed — it's translation. People often know how they feel but struggle to put it into words, so any flow that still requires journaling solves the wrong layer of the problem.",
+    approach:
+      "I designed for recognition instead of construction: twelve illustrated faces you scan and match, not a feeling you have to describe. One tap logs the check-in in under five seconds, with optional notes only if you want them — so the habit can hold without becoming another chore.",
+    outcome:
+      "Moodles encourages emotional awareness through the simplest daily habit possible. By making mood tracking effortless, the app helps users recognize patterns in their emotions without adding stress or extra work to their day.",
+    team: "Solo",
+    duration: "4 to 6 weeks · Live on the App Store",
+    platform: "iOS · Figma",
+    links: [{ label: "View on the App Store", href: "https://apps.apple.com/us/app/moodles/id6778432299" }],
   },
 ];
 
